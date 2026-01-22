@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Myntra</title>
+
+    <style> /* internal css */
+      .row-img-content {
+        margin-top: 100px;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        background-color: #fff;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .overlay-btn {
+        margin-bottom: 20px;
+      }
+      nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+      }
+      nav a:hover {
+        color: #ff4081;
+      }
+      .hero {
+        display: flex;
+        padding: 40px;
+      }
+
+      .hero img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+
+      section {
+        padding: 40px;
+        text-align: center;
+      }
+
+      section h3 {
+        margin-bottom: 20px;
+        font-size: 24px;
+        color: #555;
+      }
+
+      section img {
+        width: 200px;
+        height: auto;
+        margin: 10px;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+      }
+
+      section img:hover {
+        transform: scale(1.05);
+      }
+
+      .overlay-btn:hover {
+        background-color: #e91e63;
+      }
+
+      .col-11,
+      .col-12,
+      .col-21,
+      .col-22 {
+        margin-top: 10px;
+        height: auto;
+        width: 300px;
+      }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img
+          src="img/myntra-logo.jpg"
+          alt="Myntra Logo"
+          height="100"
+          width="150"
+        />
+      </div>
+      <nav>
+        <a href="#Men">Men</a>
+        <a href="#Women">Women</a>
+        <a href="#Kids">Kids</a>
+
+        <div class="search-container">
+          <input
+            class="search-input"
+            type="search"
+            placeholder="Search for products, brands and more"
+            aria-label="Search"
+          />
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="row">
+          <div class="col-1">
+            <img
+              src="img/WhatsApp Image 2025-12-13 at 7.10.02 PM.jpeg"
+              alt=""
+            />
+            <div class="row-img-content">
+              <h2 class="overlay-title">Your fashion, our passion</h2>
+              <button class="overlay-btn">Shop Now</button>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="col-property">
+              <div class="row1">
+                <div class="col-11">
+                  <img src="img/Mens.png" alt="" />
+                </div>
+                <div class="col-12">
+                  <img src="img/1.png" alt="" />
+                </div>
+              </div>
+              <div class="row2">
+                <div class="col-21">
+                  <img src="img/kids.png" alt="" />
+                </div>
+                <div class="col-22">
+                  <img src="img/accessiores.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="Men">
+      <h3>Men's Latest</h3>
+
+      <img src="img/M1.png" alt="" />
+      <img src="img/M2.png" alt="" />
+      <img src="img/M3.png" alt="" />
+    </section>
+
+    <section id="Women">
+      <h3>Women's Latest</h3>
+
+      <img src="img/2.png" alt="" />
+      <img src="img/3.png" alt="" />
+      <img src="img/4.png" alt="" />
+    </section>
+
+    <section id="Kids">
+      <h3>Kids Fashion</h3>
+
+      <img src="img/kids_wear (1).jpeg" alt="" />
+      <img src="img/kids_wear.jpeg" alt="" />
+      <img src="img/kids_wear_for_indian_kids (1).jpeg" alt="" />
+      <img src="img/kids_wear_for_indian_kids.jpeg" alt="" />
+      <img src="img/raju.jpeg" alt="" />
+    </section>
+  </body>
+</html>
